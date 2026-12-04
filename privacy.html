@@ -1,44 +1,19 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Perch Privacy Policy</title>
-  <link rel="icon" href="favicon.png">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="nav">
-    <a class="brand" href="./"><img src="images/icon.png" alt="" width="26" height="26">Perch</a>
-    <nav><a class="nav-download" href="https://github.com/littlemoneymike/perch/releases/latest/download/Perch.dmg">Download</a></nav>
-  </header>
-  <main class="legal">
-    <h1>Privacy Policy</h1>
-    <p>Last updated November 21, 2026.</p>
-
-    <h2>The short version</h2>
-    <p>Perch doesn't collect, store or send any personal information. It has no accounts, no analytics, no advertising and no cloud service.</p>
-
-    <h2>What Perch does on your Mac</h2>
-    <ul>
-      <li>It shows files from your Downloads folder, and files you drop on it, in its trays. It keeps a list of those files, and copies it makes when you rename or convert something, in <code>~/Library/Application Support/Perch</code> on your Mac.</li>
-      <li>It takes screenshots only when you press your screenshot keys. They stay on your Mac.</li>
-      <li>It keeps a small activity log in <code>~/Library/Logs/Perch.log</code> to help diagnose problems. It records events such as "screenshot taken", sometimes with a file's name, but never what's inside your files, and it never leaves your Mac unless you choose to send it to us.</li>
-      <li>If you convert a presentation, it asks Keynote on your Mac to export it. Nothing is uploaded.</li>
-    </ul>
-
-    <h2>The network</h2>
-    <p>Perch itself doesn't connect to the internet. When you choose AirDrop or Share, macOS's own sharing handles the file, the same as from any other app. Menu items such as <em>Perch Website</em> and <em>Send Feedback</em> simply open a page in your browser.</p>
-
-    <h2>This website</h2>
-    <p>This site is hosted on GitHub Pages and downloads are served by GitHub. GitHub may keep standard server logs, as described in GitHub's own privacy statement. The site itself uses no cookies or analytics.</p>
-
-    <h2>Contact</h2>
-    <p>Questions about privacy? <a href="https://github.com/littlemoneymike/perch/issues/new">Open an issue on GitHub</a>.</p>
-  </main>
-  <footer>
-    <span>© 2026 Perch</span>
-    <a href="./">Home</a>
-  </footer>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Perch privacy policy</title><meta name="description" content="Perch collects nothing. The app has no code that connects to the internet, and this website uses no cookies and no analytics."><link rel="canonical" href="https://getperchapp.com/privacy.html"><link rel="preload" as="font" type="font/woff2" href="/assets/archivo.DXrUVZxZ.woff2" crossorigin><meta name="theme-color" content="#e7e8eb"><link rel="icon" href="/favicon.png" sizes="48x48" type="image/png"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:site_name" content="Perch"><meta property="og:title" content="Perch privacy policy"><meta property="og:description" content="Perch collects nothing. The app has no code that connects to the internet, and this website uses no cookies and no analytics."><meta property="og:url" content="https://getperchapp.com/privacy.html"><meta property="og:image" content="https://getperchapp.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Hold, shake, hover, release. Perch’s action ring, open on Convert with PDF chosen."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Perch privacy policy"><meta name="twitter:description" content="Perch collects nothing. The app has no code that connects to the internet, and this website uses no cookies and no analytics."><meta name="twitter:image" content="https://getperchapp.com/og.png"><meta name="twitter:image:alt" content="Hold, shake, hover, release. Perch’s action ring, open on Convert with PDF chosen."><script>
+    // Adapts the page to the device. It never redirects anyone.
+    (function () {
+      var ua = navigator.userAgent || '', d = document.documentElement;
+      var touch = (navigator.maxTouchPoints || 0) > 1;
+      var mac = /Macintosh|Mac OS X/.test(ua) && !/iPhone|iPad|iPod/.test(ua);
+      // iPadOS Safari says it is a Mac, so a Mac with several touch points is a tablet.
+      var platform = /iPhone|iPod|Android.*Mobile|Mobile.*Firefox/.test(ua) ? 'phone' : (/iPad|Android/.test(ua) || (mac && touch)) ? 'tablet' : mac ? 'mac' : 'other';
+      d.dataset.platform = platform;
+      if (/Instagram|FBAN|FBAV|FB_IAB|musical_ly|BytedanceWebview|TikTok/i.test(ua)) d.dataset.inapp = 'true';
+      var q = new URLSearchParams(location.search);
+      var still = q.has('still') || matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (still) d.dataset.still = 'true';
+      // The opening animation starts from an empty stage, so hide the still until the script takes over.
+      else if (d.hasAttribute('data-intro') && matchMedia('(min-width: 901px)').matches && !q.has('for')) d.classList.add('js-intro');
+      var who = q.get('for');
+      if (who === 'students' || who === 'sellers' || who === 'office' || who === 'chat') d.dataset.for = who;
+    })();
+  </script><link rel="stylesheet" href="/assets/draw.BtcjgW9y.css"></head><body><a class="skip" href="#main">Skip to the page</a><header class="bar"><a class="mark" href="/" aria-label="Perch, home"><svg width="24" height="24" viewBox="-12 -12 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M-5.2-8.6a10 10 0 0 1 10.4 0"/><path d="M8.6-5.2a10 10 0 0 1 0 10.4"/><path d="M5.2 8.6a10 10 0 0 1-10.4 0"/><path d="M-8.6 5.2a10 10 0 0 1 0-10.4"/></g><rect x="-2.6" y="-3.3" width="5.2" height="6.6" rx="1.3" fill="currentColor"/></svg>Perch</a><nav aria-label="Site"><a href="/">Back to Perch</a></nav></header><main id="main" class="text"><h1>Privacy policy</h1><p class="dated">Last updated December 4, 2026.</p><h2>The short version</h2><p>Perch doesn’t collect, store or send any personal information. It has no accounts, no analytics, no advertising and no cloud service. The app has no code that connects to the internet.</p><h2>What the app does on your Mac</h2><ul><li>It shows new files from your Downloads folder, files you drop on a tray or use the ring on, and things you paste from the clipboard, in its trays. It keeps the list of those files, screenshots waiting in their tray (and for a day after they leave it), files made from what you paste, and the copies it makes when you rename something, in <code>~/Library/Application Support/Perch</code> on your Mac.</li><li>A converted file is a new file. It is saved beside the original, unless you choose another folder in Settings. A screenshot still waiting in its tray is converted into your screenshot folder, and when there’s no folder beside the original that Perch can write to, it uses a folder called Perch Output in Documents.</li><li>It takes a screenshot only when you ask for one, with your screenshot keys or from Perch’s menu. Screenshots stay on your Mac. macOS asks you to allow Screen Recording first, and Perch uses that permission only for the screenshots you take. It never records video.</li><li>It reads the text in a file only when you ask for it: with Copy, then Text, or when you convert a file to text. The reading happens on your Mac.</li><li>It keeps a small activity log at <code>~/Library/Logs/Perch.log</code> to help find problems. The log records events such as “capture started” and “ring opened”, sometimes with the name or location of a file, the name of the app in front, or the sharing service you chose. It never records what’s inside a file. It is kept to about half a megabyte, with one older copy beside it, and it stays on your Mac unless you choose to send it.</li><li>If you convert a presentation, it asks Keynote on your Mac to export it. Nothing is uploaded.</li></ul><h2>The network</h2><p>The app has no code that connects to the internet. When you choose AirDrop or Share, macOS’s own sharing handles the file, the same as from any other app. The menu items Perch Website and Send Feedback open a page in your browser.</p><p>There is one case where a request is made on your Mac because of Perch. To convert a saved web page (an HTML file), or to copy its text, Perch uses the text converter that comes with macOS, and that converter loads the pictures and styles the page links to. Your file isn’t sent anywhere, but the sites those links point to see a request from your Mac, as they would if you opened the page.</p><h2>This website</h2><ul><li>It uses no cookies and no analytics, and it stores nothing in your browser.</li><li>Everything on the page, including the typeface, comes from this site. It loads nothing from other companies.</li><li>The ring you can try on the page runs in your browser. Its files are drawings. Nothing is uploaded.</li><li>The page checks what kind of device you’re on, so that a Mac gets a Download button and a phone gets Send to my Mac. That check happens in your browser.</li><li>Send to my Mac opens your device’s own share sheet, or copies the address, or opens a new email in your mail app. The site doesn’t see what you do with it.</li><li>The site is hosted on GitHub Pages and the download comes from GitHub, so GitHub’s servers receive your request, as any web host does. GitHub’s own privacy statement says what it keeps.</li></ul><h2>Contact</h2><p>Questions about privacy? <a href="https://github.com/littlemoneymike/perch/issues/new">Open an issue on GitHub</a>.</p></main><footer class="foot"><p>Perch is made by one person. © 2026 Perch</p><nav aria-label="More"><a href="/privacy.html">Privacy</a><a href="https://github.com/littlemoneymike/perch/releases">All versions</a><a href="https://github.com/littlemoneymike/perch/issues/new">Feedback</a></nav></footer></body></html>

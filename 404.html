@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Page not found: Perch</title><meta name="description" content="This page isn’t here."><meta name="robots" content="noindex"><link rel="preload" as="font" type="font/woff2" href="/assets/archivo.DXrUVZxZ.woff2" crossorigin><meta name="theme-color" content="#e7e8eb"><link rel="icon" href="/favicon.png" sizes="48x48" type="image/png"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><script>
+    // Adapts the page to the device. It never redirects anyone.
+    (function () {
+      var ua = navigator.userAgent || '', d = document.documentElement;
+      var touch = (navigator.maxTouchPoints || 0) > 1;
+      var mac = /Macintosh|Mac OS X/.test(ua) && !/iPhone|iPad|iPod/.test(ua);
+      // iPadOS Safari says it is a Mac, so a Mac with several touch points is a tablet.
+      var platform = /iPhone|iPod|Android.*Mobile|Mobile.*Firefox/.test(ua) ? 'phone' : (/iPad|Android/.test(ua) || (mac && touch)) ? 'tablet' : mac ? 'mac' : 'other';
+      d.dataset.platform = platform;
+      if (/Instagram|FBAN|FBAV|FB_IAB|musical_ly|BytedanceWebview|TikTok/i.test(ua)) d.dataset.inapp = 'true';
+      var q = new URLSearchParams(location.search);
+      var still = q.has('still') || matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (still) d.dataset.still = 'true';
+      // The opening animation starts from an empty stage, so hide the still until the script takes over.
+      else if (d.hasAttribute('data-intro') && matchMedia('(min-width: 901px)').matches && !q.has('for')) d.classList.add('js-intro');
+      var who = q.get('for');
+      if (who === 'students' || who === 'sellers' || who === 'office' || who === 'chat') d.dataset.for = who;
+    })();
+  </script><link rel="stylesheet" href="/assets/draw.BtcjgW9y.css"></head><body><a class="skip" href="#main">Skip to the page</a><header class="bar"><a class="mark" href="/" aria-label="Perch, home"><svg width="24" height="24" viewBox="-12 -12 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M-5.2-8.6a10 10 0 0 1 10.4 0"/><path d="M8.6-5.2a10 10 0 0 1 0 10.4"/><path d="M5.2 8.6a10 10 0 0 1-10.4 0"/><path d="M-8.6 5.2a10 10 0 0 1 0-10.4"/></g><rect x="-2.6" y="-3.3" width="5.2" height="6.6" rx="1.3" fill="currentColor"/></svg>Perch</a></header><main id="main" class="text lost"><h1>This page isn’t here.</h1><p>The address may be old or mistyped. Perch’s home page is at getperchapp.com.</p><p><a class="act" href="/">Go to the Perch page</a></p></main><footer class="foot"><p>Perch is made by one person. © 2026 Perch</p><nav aria-label="More"><a href="/privacy.html">Privacy</a><a href="https://github.com/littlemoneymike/perch/releases">All versions</a><a href="https://github.com/littlemoneymike/perch/issues/new">Feedback</a></nav></footer></body></html>
