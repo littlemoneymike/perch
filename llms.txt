@@ -1,0 +1,29 @@
+# Perch
+
+> Perch is a free menu-bar app for Mac (macOS 14 or later, Apple Silicon and Intel). Shake a file lightly while you drag it, and a ring opens around it: up converts, right renames, down copies, left sends. Let go on a choice to run it. New downloads and screenshots wait in two small trays in the corners of the screen.
+
+Facts, checked against the app's code:
+
+- Price: free. No account. The app has no code that connects to the internet, no analytics and no cloud service.
+- Requires macOS 14 Sonoma or later. Runs on Apple Silicon and Intel. Signed with a Developer ID and notarized by Apple.
+- File Tray, top right: appears when a download finishes and whenever a file is being dragged in any app. Files wait there to be dragged where they're needed. It hides about five seconds after you stop using it.
+- Screenshot Tray, bottom right: Perch's own screenshot keys (Shift Command 7 unless you choose others) capture an area, and the screenshot waits here. Screenshots still in the tray when it hides are saved to the screenshot folder, the Desktop by default.
+- The ring opens when you shake a file you're dragging, from a tray or from another app. If an app's drag only promises a file, drop it in the File Tray first and shake it from there. Letting go anywhere else on the ring cancels; moving well away drops the file as usual.
+- Convert: pictures to JPG, PNG, HEIC or PDF, several pictures into one PDF, or a smaller copy. PDFs to JPG, PNG, TXT or PPTX (each page as a picture). DOCX, DOC, ODT, RTF, HTML, web archives and other text files, such as TXT, Markdown or CSV, to TXT, RTF or DOCX. PowerPoint and Keynote files to PDF, when Keynote is installed. Nothing else converts.
+- Rename: a new name, the date, find and replace, or numbers for several files. It renames a copy that Perch keeps unless you choose to rename the original. Screenshots and files Perch made are renamed directly.
+- Copy: the file, the text in it (read from PDFs, pictures and documents, with OCR when needed), its name or its path.
+- Send: AirDrop, up to four folders you choose (always a copy, never an overwrite), the Share menu, or the Trash (it asks first).
+- Converted files are new files, saved beside the original unless another folder is chosen in Settings. Originals are not changed.
+- Made by one developer. Not on the Mac App Store; it downloads from GitHub.
+
+## Pages
+
+- [Home](https://getperchapp.com/): what Perch does, with drawn scenes of it at work
+- [Try the ring](https://getperchapp.com/try.html): a guided try of the gesture in the browser
+- [Setup and questions](https://getperchapp.com/help.html): installing it in five steps, what each side of the ring does, the shortcuts, permissions, and answers to common questions
+- [Privacy policy](https://getperchapp.com/privacy.html): what the app and this website do with data
+
+## Download
+
+- [Perch.dmg, the latest release](https://github.com/littlemoneymike/perch/releases/latest/download/Perch.dmg)
+- [All releases](https://github.com/littlemoneymike/perch/releases)
